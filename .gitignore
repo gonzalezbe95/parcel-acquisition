@@ -1,0 +1,39 @@
+# Node modules
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist/
+build/
+.bundle-cache/
+.eslintcache
+
+# ArcGIS Experience Builder build / temporary files
+server/
+temp/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# VS Code
+.vscode/
+.history/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+
+# npm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional: coverage (if you add tests)
+coverage/

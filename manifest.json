@@ -1,0 +1,15 @@
+{
+  "name": "parcel-acquisition",
+  "label": "Parcel Acquisition Append Tool",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.17.0",
+  "author": "Benito Gonzalez",
+  "description": "This widget allows users to append existing tax parcel data into the Realty Department's Realty Acquisition Layer",
+  "properties": {},
+  "defaultSize": {
+    "width": 800,
+    "height": 500
+  },
+  "translatedLocales": ["en"]
+}
